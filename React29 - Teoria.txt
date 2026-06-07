@@ -1,0 +1,5 @@
+SSR generuje stronę na serwerze przed wysłaniem do przeglądarki, a CSR renderuje ją dopiero w przeglądarce użytkownika. SSR jest lepsze dla SEO i szybkiego pierwszego wyświetlenia, a CSR daje bardziej płynne działanie aplikacji.
+
+Do e-commerce lepsze jest SSR, bo strony produktów szybciej się ładują i są lepiej widoczne w Google. CSR można użyć tylko do interaktywnych elementów jak koszyk czy filtrowanie.
+
+SSG jest lepsze, gdy treści rzadko się zmieniają, bo strony są generowane wcześniej i szybko się ładują. Przykład to blog albo strona z dokumentacją, gdzie artykuły nie zmieniają się co chwilę.
